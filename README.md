@@ -1,5 +1,9 @@
 # Black Friday Deal Finder 2026 — make.fun bounty entry
 
+[![make.fun](https://make.fun/badge/black-friday-deal-finder-01.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
+[![rank](https://make.fun/badge/black-friday-deal-finder-01/acakacak099-creator/black-friday-deal-finder/rank.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
+[![reward](https://make.fun/badge/black-friday-deal-finder-01/acakacak099-creator/black-friday-deal-finder/reward.svg)](https://make.fun/bounty/black-friday-deal-finder-01)
+
 Bounty: https://make.fun/bounty/black-friday-deal-finder-01
 Entrant: @acakacak (make.fun) · GitHub: acakacak099-creator
 Round 3 closes: Sat 28 Nov 2026, 19:42 WIB · Final deadline: Sun 29 Nov 2026, 07:42 WIB
