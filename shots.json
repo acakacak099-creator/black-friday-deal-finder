@@ -1,0 +1,6 @@
+[
+  {"file": "1-desktop-top.jpg", "note": "Desktop 1280x800, top of the site: header, badges, top-pick banner (Beats Studio Pro $99 was $299, 67% off), search/filter/sort controls, first deal cards. Taken 28 Nov 2026 ~18:45 WIB with chrome-headless-shell after the topPick fix.", "path": "/", "viewport": {"height": 800, "width": 1280}},
+  {"file": "2-desktop-filtered.jpg", "note": "Desktop 1280x800, search 'TV' applied: search box shows TV, count reads '5 of 20 deals', three TV deal cards. Shows search/filter visibly working.", "path": "/", "viewport": {"height": 800, "width": 1280}},
+  {"file": "3-desktop-compare.jpg", "note": "Desktop 1280x800, scrolled to the cross-store comparison tables (AirPods Pro 3, Sony WH-1000XM5) and the verification section.", "path": "/", "viewport": {"height": 800, "width": 1280}},
+  {"file": "4-phone.jpg", "note": "Phone 390x844: header, badges, top-pick banner stacked for a phone layout.", "path": "/", "viewport": {"height": 844, "width": 390}}
+]
