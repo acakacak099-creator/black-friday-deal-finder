@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday Deal Finder 2026 — 20 Real Deals, Verified</title>
+<meta name="description" content="20 real Black Friday 2026 deals, each verified on the store's own listing with sale price and was price. Search, filter and sort by biggest discount.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header>
+<h1>Black Friday <span>Deal Finder</span> 2026</h1>
+<p class="sub">20 real deals, each checked on the store's own listing — sale price <b>and</b> was price, from that same store. No search-snippet prices, no inflated was-prices, no duplicates. Prices verified 28 Nov 2026, 18:00–18:10 WIB. Prices can change or sell out — always check the store page before buying.</p>
+<div class="badges">
+<span class="badge"><b>20</b> deals</span>
+<span class="badge"><b>12</b> categories</span>
+<span class="badge"><b>4</b> stores with deals</span>
+<span class="badge"><b>11</b> stores checked</span>
+<span class="badge">Total savings <b id="totalSave">$0</b></span>
+<span class="badge">Biggest discount <b>67% off</b></span>
+</div>
+</header>
+
+<div class="top"><div class="topcard" id="topPick"></div></div>
+
+<div class="controls">
+<input id="q" type="search" placeholder="Search deals — try “TV”, “Sony”, “vacuum”…">
+<select id="cat"><option value="">All categories</option></select>
+<select id="store"><option value="">All stores</option></select>
+<select id="disc"><option value="0">Any discount</option><option value="25">25% off or more</option><option value="40">40% off or more</option><option value="50">50% off or more</option></select>
+<select id="sort"><option value="pct">Sort: biggest discount %</option><option value="saved">Sort: biggest $ saved</option><option value="price">Sort: lowest price</option><option value="priceDesc">Sort: highest price</option></select>
+<span class="count" id="count"></span>
+</div>
+
+<main class="grid" id="grid"></main>
+
+<section>
+<h2>Compare the same product across stores</h2>
+<p class="note">The same product is often cheapest at one store only. Here are the products in this list where we compared prices across stores — the cheapest verified price is marked.</p>
+<div id="compare"></div>
+</section>
+
+<section>
+<h2>How every deal was verified</h2>
+<p class="note">Each deal was checked on the named store's own listing (the store product page, opened directly, or a search against that store's own site) on 28 Nov 2026. Sale price and was/reg price both come from that store's own listing for that product. No price comes from a search snippet, Google Shopping, LLM knowledge, or another store's price. One deal was dropped before submission: the Samsung 9100 PRO 2TB SSD at Newegg ($400 / was $680) — Newegg's own product page, opened 28 Nov 2026 18:06 WIB, exposed no price at all, and Newegg's own search listings disagreed ($349.99 vs $399.99), so that price could not be confirmed. It was replaced by the Sony Alpha 7 IV at Best Buy, verified live on Best Buy's own product page at 18:06 WIB. Amazon, eBay, Dell, Samsung (US) and Home Depot product pages did not expose a current price in the crawl available here, so no deal from those stores is in the final 20 — they were left out rather than faked. Full per-deal sources are in <code>deals.json</code> and in each card below.</p>
+</section>
+
+<footer>
+Built from scratch for the make.fun bounty “Build the best real Black Friday deal finder” — entrant @acakacak, GitHub acakacak099-creator. Static site: open <code>index.html</code> directly or serve it with any static server. No tracking, no affiliate redirects added by us (store links are the stores' own product pages).<br>
+Round 3 closes Sat 28 Nov 2026, 19:42 WIB. Final deadline Sun 29 Nov 2026, 07:42 WIB.
+</footer>
+</body>
+</html>

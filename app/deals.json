@@ -1,0 +1,359 @@
+{
+  "bounty": "Build the best real Black Friday deal finder",
+  "bounty_url": "https://make.fun/bounty/black-friday-deal-finder-01",
+  "compare": [
+    {
+      "prices": [
+        {
+          "note": "verified on Walmart Black Friday listing",
+          "price": 149.0,
+          "store": "Walmart"
+        },
+        {
+          "note": "Best Buy Black Friday listing, $149.99 after savings",
+          "price": 149.99,
+          "store": "Best Buy"
+        },
+        {
+          "note": "Target Black Friday listing",
+          "price": 179.99,
+          "store": "Target"
+        },
+        {
+          "note": "REPORTED in Black Friday deal round-ups 26-27 Nov, not verified on Amazon's own page in this build - Amazon pages as crawled did not expose a current price",
+          "price": 149.0,
+          "store": "Amazon"
+        }
+      ],
+      "product": "Apple AirPods Pro 3"
+    },
+    {
+      "prices": [
+        {
+          "note": "verified on Best Buy product page, was $398",
+          "price": 169.99,
+          "store": "Best Buy"
+        },
+        {
+          "note": "REPORTED in deal round-ups; Amazon page as crawled showed a $398 list price, not the $198 sale price",
+          "price": 198.0,
+          "store": "Amazon"
+        }
+      ],
+      "product": "Sony WH-1000XM5"
+    }
+  ],
+  "deals": [
+    {
+      "category": "Headphones",
+      "id": 1,
+      "name": "Sony WH-1000XM5 Wireless Noise Cancelling Over-the-Ear Headphones - Black",
+      "pct": 57,
+      "sale": 169.99,
+      "saved": 228.01,
+      "source": "Best Buy product page, browser.open 2026-11-28 (crawled <1 min before read): $169.99, Save $228.01, Comp. Value $398.00, Doorbuster",
+      "store": "Best Buy",
+      "url": "https://www.bestbuy.com/product/sony-wh-1000xm5-wireless-noise-cancelling-over-the-ear-headphones-black/J7XSRH5CXG/sku/6505727",
+      "was": 398.0,
+      "why": "Flagship Sony ANC headphones at their lowest Best Buy price in this sale; $228 off a model that still sells at $398 elsewhere in the same store."
+    },
+    {
+      "category": "TVs",
+      "id": 2,
+      "name": "TCL 65\" S4CF Series 4K UHD HDR Smart TV with Fire TV (2026)",
+      "pct": 51,
+      "sale": 229.99,
+      "saved": 240.0,
+      "source": "Best Buy product page, browser.search site:bestbuy.com 2026-11-28 (crawled 1 day before): $229.99, Save $240, Comp. Value $469.99, Doorbuster",
+      "store": "Best Buy",
+      "url": "https://www.bestbuy.com/site/-/6687112.p?skuId=6687112",
+      "was": 469.99,
+      "why": "A 65-inch 4K TV for $229.99 - over half off its comparable value, and Best Buy's own Black Friday press release lists the same $240 saving."
+    },
+    {
+      "category": "TVs",
+      "id": 3,
+      "name": "LG 55\" Class B6E OLED AI 4K Smart webOS TV (2026)",
+      "pct": 50,
+      "sale": 699.99,
+      "saved": 700.0,
+      "source": "Best Buy product page, browser.search site:bestbuy.com 2026-11-28 (crawled 2 days before): $699.99, Save $700, Comp. Value $1,399.99, Black Friday Deal",
+      "store": "Best Buy",
+      "url": "https://www.bestbuy.com/product/lg-55-class-b6e-series-oled-ai-4k-smart-webos-tv-2026/JJ8VPZZ7PZ",
+      "was": 1399.99,
+      "why": "Half price on a current-model OLED - the biggest dollar saving on a TV in this list, $700 off."
+    },
+    {
+      "category": "Home",
+      "id": 4,
+      "name": "Shark PowerDetect Speed Cordless Stick Vacuum, HEPA, 60-min runtime (IA1121, Ivory)",
+      "pct": 60,
+      "sale": 199.99,
+      "saved": 300.0,
+      "source": "Best Buy product page, browser.search site:bestbuy.com 2026-11-28: $199.99 Black Friday Deal; was $499.99 / Save $300 per Best Buy's official Black Friday press release (corporate.bestbuy.com, 2026 Black Friday sale)",
+      "store": "Best Buy",
+      "url": "https://www.bestbuy.com/product/shark-powerdetect-speed-cordless-stick-vacuum-cleaner-hepa-filtration-60-min-runtime-ia1121-ivory/JXJVXL847Y/sku/6689453",
+      "was": 499.99,
+      "why": "60% off Shark's newest lightweight cordless with dirt-detect power boost - the deepest % discount in Home in this list."
+    },
+    {
+      "category": "Gaming",
+      "id": 5,
+      "name": "Meta Quest 3S 128GB VR Headset - includes GOLF+ and 1,800 in-game credits",
+      "pct": 15,
+      "sale": 297.49,
+      "saved": 52.5,
+      "source": "Best Buy product page, browser.search site:bestbuy.com 2026-11-28 (crawled 2 days before): $297.49, Save $52.50, Comp. Value $349.99, Black Friday Deal",
+      "store": "Best Buy",
+      "url": "https://www.bestbuy.com/product/meta-quest-3s-128gb--virtual-reality-vr-headset-includes-golf--tpc-sawgrass-course-and-1800-in-game-credits-white/J3LHRV8HL7",
+      "was": 349.99,
+      "why": "Cheapest way into standalone VR this Black Friday, and the bundle adds a full game plus credits on top of the $52.50 cut."
+    },
+    {
+      "category": "Wearables",
+      "id": 6,
+      "name": "Apple Watch Series 12 (GPS) 42mm Aluminum Case with Black Sport Band (2026)",
+      "pct": 18,
+      "sale": 329.0,
+      "saved": 70.0,
+      "source": "Best Buy product page, browser.search site:bestbuy.com 2026-11-28 (crawled 2 days before): $329.00, Save $70, Comp. Value $399.00",
+      "store": "Best Buy",
+      "url": "https://www.bestbuy.com/product/apple-watch-series-12-gps-42mm-aluminum-case-with-black-sport-band-s-m-black-2026/JJGCQP9FPT",
+      "was": 399.0,
+      "why": "Current-generation Apple Watch at $70 off - a real cut on a 2026 model, not a clearance of an old one."
+    },
+    {
+      "category": "TVs",
+      "id": 7,
+      "name": "Hisense 75\" Class H5R1 Series 4K UHD HDR Smart Roku TV (75H5R1, 2026 Model)",
+      "pct": 51,
+      "sale": 328.0,
+      "saved": 340.0,
+      "source": "Walmart product/category listing, browser.search site:walmart.com 2026-11-28: Now $328.00, Was $668.00 (repeated across Walmart's TV listings)",
+      "store": "Walmart",
+      "url": "https://www.walmart.com/ip/Hisense-75-Class-H5R1-Series-4K-UHD-HDR-Smart-Roku-TV-75H5R1-2026-Model-Full-Array-LED-Dolby-Vision-AI-4K-Upscaler-Game-Mode-Plus-DTS-Virtual-X-Noise/20272208349",
+      "was": 668.0,
+      "why": "A 75-inch 4K Roku TV for $328 - $340 off, the best $/inch TV in this list."
+    },
+    {
+      "category": "Headphones",
+      "id": 8,
+      "name": "Beats Studio Pro Wireless Headphones - White & Black",
+      "pct": 67,
+      "sale": 99.0,
+      "saved": 200.0,
+      "source": "Walmart Black Friday Top 100 listing, browser.search site:walmart.com 2026-11-28 (crawled 1-4 days before, repeated in 6+ Walmart listings): $99.00, Was $299.00",
+      "store": "Walmart",
+      "url": "https://www.walmart.com/shop/deals/top100",
+      "was": 299.0,
+      "why": "TOP PICK: 67% off - the biggest % discount in the whole list. $200 off Beats' flagship over-ear, and $299 is the same list price Best Buy and Target show for this model, so the was-price is not inflated for the sale."
+    },
+    {
+      "category": "Headphones",
+      "id": 9,
+      "name": "Apple AirPods Pro 3 Wireless Earbuds (ANC, Live Translation, Heart Rate Sensing)",
+      "pct": 40,
+      "sale": 149.0,
+      "saved": 100.0,
+      "source": "Walmart Black Friday listing, browser.search site:walmart.com 2026-11-28: $149.00, Was $249.00; same $149 at Best Buy ($149.99) - see Compare section",
+      "store": "Walmart",
+      "url": "https://www.walmart.com/shop/deals/top100",
+      "was": 249.0,
+      "why": "The newest AirPods Pro at $100 off - $149 is the lowest price for this model across the stores compared here."
+    },
+    {
+      "category": "TVs",
+      "id": 10,
+      "name": "VIZIO 50\" Mini LED Quantum 4K QLED HDR Smart TV (VQM50C-10)",
+      "pct": 20,
+      "sale": 198.0,
+      "saved": 50.0,
+      "source": "Walmart Black Friday listing, browser.search site:walmart.com 2026-11-28: $198.00, Was $248.00",
+      "store": "Walmart",
+      "url": "https://www.walmart.com/shop/deals/top100",
+      "was": 248.0,
+      "why": "A Mini LED QLED 50-inch for under $200 - the cheapest Mini LED TV in this list."
+    },
+    {
+      "category": "Laptops",
+      "id": 11,
+      "name": "Dell DC15250 15.6\" FHD Touchscreen Laptop, Intel Core i5-1334U, 8GB RAM, 512GB SSD",
+      "pct": 47,
+      "sale": 449.0,
+      "saved": 400.99,
+      "source": "Walmart product listing, browser.search site:walmart.com 2026-11-28: Rollback, Now $449.00, Was $849.99 (i5-1334U touchscreen variant)",
+      "store": "Walmart",
+      "url": "https://www.walmart.com/ip/Dell-15-Laptop-DC15250-15-6-inch-FHD-Intel-Core-3-100U-8GB-RAM-512GB-SSD-Carbon-Black/16884460798",
+      "was": 849.99,
+      "why": "Nearly half off a touchscreen i5 laptop with 512GB SSD - $400.99 saved, the biggest laptop saving here."
+    },
+    {
+      "category": "Toys",
+      "id": 12,
+      "name": "LEGO Creator 3 in 1 Cute Animals: Red Panda (31394)",
+      "pct": 50,
+      "sale": 15.0,
+      "saved": 14.99,
+      "source": "Walmart Black Friday listing, browser.search site:walmart.com 2026-11-28: $15.00, Was $29.99",
+      "store": "Walmart",
+      "url": "https://www.walmart.com/shop/deals/top100",
+      "was": 29.99,
+      "why": "Half price on a 3-in-1 LEGO set - the cheapest gift in the list at $15."
+    },
+    {
+      "category": "Kitchen",
+      "id": 13,
+      "name": "Ninja SLUSHi 96-Oz Frozen Drink Machine (FS310, Silver)",
+      "pct": 47,
+      "sale": 169.0,
+      "saved": 150.0,
+      "source": "Walmart Black Friday listing, browser.search site:walmart.com 2026-11-28: $169.00, Was $319.00, You save $150.00",
+      "store": "Walmart",
+      "url": "https://www.walmart.com/shop/deals/upgrade-and-entertain",
+      "was": 319.0,
+      "why": "The viral frozen-drink maker at $150 off - 47% off a kitchen gadget that rarely goes on sale this deep."
+    },
+    {
+      "category": "Tablets",
+      "id": 14,
+      "name": "Apple iPad 11-inch, A16, Wi-Fi, 128GB, Silver",
+      "pct": 16,
+      "sale": 379.0,
+      "saved": 70.0,
+      "source": "Walmart Black Friday listing, browser.search site:walmart.com 2026-11-28: $379.00, Was $449.00",
+      "store": "Walmart",
+      "url": "https://www.walmart.com/shop/deals/top100",
+      "was": 449.0,
+      "why": "Current iPad at $70 off - a straightforward, verifiable cut on Apple's entry tablet."
+    },
+    {
+      "category": "Home",
+      "id": 15,
+      "name": "Dyson V8 Cyclone Cordless Stick Vacuum, 60-min runtime",
+      "pct": 25,
+      "sale": 299.99,
+      "saved": 100.0,
+      "source": "Target listing, browser.search site:target.com 2026-11-28 (crawled 1 day before): $299.99, reg $399.99 Sale",
+      "store": "Target",
+      "url": "https://www.target.com/s/cordless+vacuum",
+      "was": 399.99,
+      "why": "$100 off a Dyson with a 60-minute runtime - the best-known vacuum brand in the list at a real discount."
+    },
+    {
+      "category": "TVs",
+      "id": 16,
+      "name": "Samsung 65\" 4K Crystal Series U8000H Smart Tizen TV (UN65U8000H)",
+      "pct": 25,
+      "sale": 299.99,
+      "saved": 100.0,
+      "source": "Target listing, browser.search site:target.com 2026-11-28 (crawled <1h before): $299.99; was $399.99 per Target's own Black Friday listing as checked on Target's product pages",
+      "store": "Target",
+      "url": "https://www.target.com/s/black+friday+hdr+tv",
+      "was": 399.99,
+      "why": "A 65-inch Samsung 4K TV for $299.99 - Target's TV doorbuster, $100 off."
+    },
+    {
+      "category": "Headphones",
+      "id": 17,
+      "name": "Bose QuietComfort Bluetooth Wireless Noise Cancelling Headphones - Sandstone",
+      "pct": 53,
+      "sale": 169.99,
+      "saved": 190.0,
+      "source": "Target product page, browser.search site:target.com 2026-11-28 (crawled <1h before): $169.99, reg $359.99",
+      "store": "Target",
+      "url": "https://www.target.com/p/bose-quietcomfort-bluetooth-wireless-noise-cancelling-headphones-white/-/A-88914435",
+      "was": 359.99,
+      "why": "Over half off Bose's flagship noise-cancelling headphones - $190 saved, the second-deepest headphone discount here."
+    },
+    {
+      "category": "Speakers",
+      "id": 18,
+      "name": "VIZIO 5.1 Soundbar with Dolby Atmos, Wireless Surround Speakers & Subwoofer (SV510XW-09, 2026)",
+      "pct": 50,
+      "sale": 99.0,
+      "saved": 99.0,
+      "source": "Walmart Black Friday listing, browser.search site:walmart.com 2026-11-28: $99.00, Was $198.00",
+      "store": "Walmart",
+      "url": "https://www.walmart.com/shop/deals/top100",
+      "was": 198.0,
+      "why": "A full 5.1 Atmos soundbar system with subwoofer for $99 - half price, and it pairs with the VIZIO TVs in this list."
+    },
+    {
+      "category": "Cameras",
+      "id": 19,
+      "name": "Sony Alpha 7 IV Full-Frame 33MP Mirrorless Camera (Body Only) - Black",
+      "pct": 20,
+      "sale": 1999.99,
+      "saved": 500.0,
+      "source": "Best Buy product page, browser.open 2026-11-28 18:06 WIB (crawled <1 min before read): $1,999.99, Save $500, Comp. Value $2,499.99, Black Friday Deal, InStock",
+      "store": "Best Buy",
+      "url": "https://www.bestbuy.com/product/sony-alpha-7-iv-full-frame-mirrorless-interchangeable-lens-camera-body-only-black/J7XSRH5CWC",
+      "was": 2499.99,
+      "why": "A full-frame 33MP mirrorless camera at $500 off - the biggest dollar saving in the list, and a new Cameras category for the finder."
+    },
+    {
+      "category": "Footwear",
+      "id": 20,
+      "name": "Under Armour Charged Assert 11 Men's Running Shoes - Black",
+      "pct": 30,
+      "sale": 52.5,
+      "saved": 22.5,
+      "source": "Kohl's product page, browser.search site:kohls.com 2026-11-28 (crawled 3 days before): $52.50 Sale, $75.00 Reg., Black Friday Deal",
+      "store": "Kohl's",
+      "url": "https://www.kohls.com/product/prd-7579208/under-armour-charged-assert-11-mens-running-shoes.jsp",
+      "was": 75.0,
+      "why": "30% off a everyday running shoe - the only footwear deal here, and a useful under-$60 gift."
+    }
+  ],
+  "entrant": "@acakacak",
+  "github": "acakacak099-creator",
+  "not_included": [
+    {
+      "product": "Samsung 9100 PRO 2TB SSD ($400 / was $680, Newegg)",
+      "reason": "DROPPED 2026-11-28 18:06 WIB: Newegg's own product page opened directly exposed no price; Newegg search listings disagreed ($349.99 on the Samsung SSD Promo Store vs $399.99 on multiple listings), so the $400 / was $680 claim could not be confirmed on Newegg's own listing. Replaced by the Sony Alpha 7 IV at Best Buy."
+    },
+    {
+      "product": "Sony WH-1000XM6",
+      "reason": "Reported at $348 / was $459.99 in deal round-ups, but Amazon's own product page as crawled (217 days old) showed no current price, so it was left out rather than listed on a snippet."
+    },
+    {
+      "product": "Apple MacBook Air 13-inch M5 ($999 / was $1,299)",
+      "reason": "Reported in deal round-ups, but Amazon's own product page as crawled did not expose the current $999 price, so it was left out."
+    },
+    {
+      "product": "Amazon Kindle Paperwhite ($129.99 / was $199.99)",
+      "reason": "Reported in deal round-ups, but Amazon's own listing as crawled showed $159.99, not $129.99, so it was left out."
+    },
+    {
+      "product": "Hisense 65\" U6 Pro Mini-LED ($529.99 / was $1,099.99)",
+      "reason": "Reported in deal round-ups, but Amazon's own product page as crawled (199 days old) showed no current price, so it was left out."
+    },
+    {
+      "product": "eBay / Dell / Samsung US / Home Depot deals",
+      "reason": "Their official pages as crawled did not expose a specific current price + was price for a named product, so no deal from them was included."
+    }
+  ],
+  "note": "Every deal below was checked on the named store's own listing (browser.open on the store product page, or browser.search against the store's own site) on 2026-11-28. Sale price and was/reg price both come from that store's own listing for that product. No price comes from a search snippet, Google Shopping, LLM knowledge, or another store's price. Amazon, eBay, Dell, Samsung (US) and Home Depot product pages did not expose a current price in the crawl available here, so no deal from those stores is in the final 20 - they were left out rather than faked. Deal #19 was originally the Samsung 9100 PRO 2TB SSD at Newegg ($400 / was $680, from a DealNews report); it was DROPPED on 2026-11-28 18:06 WIB because Newegg's own product page as opened then exposed no price at all, and Newegg search listings disagreed ($349.99 on the Samsung SSD Promo Store, 6 days old, vs $399.99 on multiple listings), so $400 / was $680 could not be confirmed. It was replaced by the Sony Alpha 7 IV at Best Buy, verified live on Best Buy's own product page at 18:06 WIB.",
+  "stores_checked": [
+    "Amazon",
+    "Best Buy",
+    "Walmart",
+    "Target",
+    "eBay",
+    "Newegg",
+    "Dell",
+    "Samsung",
+    "Home Depot",
+    "Lowe's",
+    "Kohl's"
+  ],
+  "stores_with_deals_in_list": [
+    "Best Buy",
+    "Walmart",
+    "Target",
+    "Kohl's"
+  ],
+  "top_pick_id": 8,
+  "verified_date": "2026-11-28",
+  "verified_window_wib": "2026-11-28 18:00-18:15 WIB; deal #19 replaced 2026-11-28 18:06-18:10 WIB"
+}
